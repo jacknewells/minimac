@@ -10,6 +10,7 @@ Minimac gives Windows a dock, a top bar and a tidy set of controls for how your 
 - **Top bar.** Menus on the left. Volume, battery, network, quick settings and the clock on the right. Turn off anything you don't use.
 - **Launchpad.** Shows every app in one place. Type to filter.
 - **Quick search.** Press Alt + Space to find apps, folders and Windows settings, do a sum or search the web.
+- **Window previews.** Point at an open app to see its windows, then click the one you want.
 - **Window snapping.** Turn it on to send windows to halves and quarters of the screen from the keyboard.
 - **Hot corners.** Push the mouse into a corner to show the desktop, open Launchpad, lock your PC and more.
 - **Your own icons.** Swap the picture on any dock icon.
@@ -28,22 +29,24 @@ Minimac follows your Windows light or dark mode, or you can pick one yourself.
 
 ## Download
 
-The first public release isn't out yet. When it is, it will be on the [Releases page](https://github.com/jacknewells/minimac/releases), with two files:
+Get the newest version here. There's one file for each kind of PC:
 
 | File | For |
 | --- | --- |
-| `Minimac.exe` | Most Windows PCs |
-| `Minimac-ARM.exe` | PCs with an ARM processor, such as Snapdragon laptops |
+| [Minimac.exe](https://github.com/jacknewells/minimac/releases/latest/download/Minimac.exe) | Most Windows PCs |
+| [Minimac-ARM.exe](https://github.com/jacknewells/minimac/releases/latest/download/Minimac-ARM.exe) | PCs with an ARM processor, such as Snapdragon laptops |
 
 Not sure which one you need? Open **Settings > System > About** and look at **System type**.
 
-Minimac is made for Windows 11.
+Minimac is made for Windows 11. It isn't signed yet, so Windows may warn you the first time you open it. Choose **More info**, then **Run anyway**, if you're happy to go ahead.
 
 ## Good to know
 
 - There's nothing to install. Open the file and the dock appears.
 - Your Windows taskbar is hidden while Minimac is open and comes back when you quit. You can keep the taskbar if you prefer.
 - Your settings stay on your PC.
+- Minimac looks for updates once a day and asks before it installs anything. You can turn this off.
+- To remove it, open Minimac's settings and choose **General > Remove Minimac**. Your taskbar and any Windows settings you changed in Minimac go back to how they were.
 
 ## Problems and ideas
 
