@@ -6,7 +6,7 @@ Minimac gives Windows a dock, a top bar and a tidy set of controls for how your 
 
 ## What it does
 
-- **Dock.** Keeps your apps along any edge of the screen and grows each icon as you point at it. Drag apps, files and folders onto it, and drag them off again.
+- **Dock.** Keeps your apps along any edge of the screen and grows each icon as you point at it. Drag apps, files and folders onto it, and drag them off again. Click a folder to see what's inside.
 - **Top bar.** Menus on the left. Volume, battery, network, quick settings and the clock on the right. Turn off anything you don't use.
 - **Launchpad.** Shows every app in one place. Type to filter.
 - **Quick search.** Press Alt + Space to find apps, folders and Windows settings, do a sum or search the web.
@@ -42,11 +42,11 @@ Minimac is made for Windows 11. It isn't signed yet, so Windows may warn you the
 
 ## Good to know
 
-- There's nothing to install. Open the file and the dock appears.
+- Open the file and choose **Install**. Minimac goes in your Start menu and installed apps, and opens when you sign in. You can turn that off. No admin rights needed.
 - Your Windows taskbar is hidden while Minimac is open and comes back when you quit. You can keep the taskbar if you prefer.
 - Your settings stay on your PC.
 - Minimac looks for updates once a day and asks before it installs anything. You can turn this off.
-- To remove it, open Minimac's settings and choose **General > Remove Minimac**. Your taskbar and any Windows settings you changed in Minimac go back to how they were.
+- To remove it, open Minimac's settings and choose **General > Remove Minimac**, or uninstall it from your Windows apps list. Your taskbar and any Windows settings you changed in Minimac go back to how they were.
 
 ## Problems and ideas
 
