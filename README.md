@@ -7,6 +7,7 @@ Minimac gives Windows a dock, a top bar and a tidy set of controls for how your 
 ## What it does
 
 - **Dock.** Keeps your apps along any edge of the screen and grows each icon as you point at it. Drag apps, files and folders onto it, and drag them off again. Click a folder to see what's inside.
+- **App folders.** Drag one dock icon onto another to group them, then click the name to change it.
 - **Top bar.** Menus on the left. Volume, battery, network, quick settings and the clock on the right. Turn off anything you don't use.
 - **Launchpad.** Shows every app in one place. Type to filter.
 - **Quick search.** Press Alt + Space to find apps, folders and Windows settings, do a sum or search the web.
